@@ -45,7 +45,7 @@
 
 **1. Сметанин А. А., Духанов А. В., Герасимчук М. Ю., Гудов Е. В. Разработка алгоритма формирования рекомендаций выбора моделей детектирования объектов на основе мета-признаков данных и базы знаний экспериментов // Научно-технический вестник информационных технологий, механики и оптики. 2026. Т. 26, № 1. С. 104–115.**
 
-URL:https://ntv.ifmo.ru/ru/article/24042/razrabotka_algoritma_formirovaniya_rekomendaciy_vybora_modeley_detektirovaniya_obektov_na_osnove_meta-priznakov_dannyh_i_bazy_znaniy_eksperimentov.htm.
+URL:https://ntv.ifmo.ru/ru/article/24042/razrabotka_algoritma_formirovaniya_rekomendaciy_vybora_modeley_detektirovaniya_obektov_na_osnove_meta-priznakov_dannyh_i_bazy_znaniy_eksperimentov.htm. (Дата обращения: 08.12.2026)
 
 **Краткое описание:** Предложен подбор детекторов объектов по признакам датасета и результатам предыдущих экспериментов; модели ранжируются по mAP и FPS. 
 
@@ -53,7 +53,7 @@ URL:https://ntv.ifmo.ru/ru/article/24042/razrabotka_algoritma_formirovaniya_reko
 
 **2. Обухов А. Д. Метод автоматического поиска структуры и параметров нейронных сетей для решения задач обработки информации // Известия Саратовского университета. Новая серия. Серия: Математика. Механика. Информатика. 2023. Т. 23, № 1. С. 113–125.**
 
-URL: https://www.mathnet.ru/rus/isu972
+URL: https://www.mathnet.ru/rus/isu972 (Дата обращения: 08.12.2026)
 
 **Краткое описание:** Рассмотрен автоматический подбор архитектуры и параметров нейросетей, в том числе сверточных; проведено сравнение по точности и времени поиска.
 
@@ -61,7 +61,7 @@ URL: https://www.mathnet.ru/rus/isu972
  
 **3. Усова М. А., Лебедев И. Г., Штанюк А. А., Баркалов К. А. Алгоритм глобальной оптимизации для настройки гиперпараметров методов машинного обучения // Проблемы информатики. 2025. № 4. С. 52–72.**
 
-URL: https://icmmg.nsc.ru/ru/content/articles/algoritm-globalnoy-optimizacii-dlya-nastroyki-giperparametrov-metodov-mashinnogo  
+URL: https://icmmg.nsc.ru/ru/content/articles/algoritm-globalnoy-optimizacii-dlya-nastroyki-giperparametrov-metodov-mashinnogo (Дата обращения: 08.12.2026)
 
 **Краткое описание:** Исследован подбор гиперпараметров при возможной невычислимости целевой функции для некоторых конфигураций. 
 
@@ -69,7 +69,7 @@ URL: https://icmmg.nsc.ru/ru/content/articles/algoritm-globalnoy-optimizacii-dly
 
 **4. Рабинович Я. И. Процедура построения множества Парето для дифференцируемых критериальных функций // Информатика и её применения. 2023. Т. 17, № 4. С. 17–22.**
 
-URL: https://www.mathnet.ru/rus/ia869
+URL: https://www.mathnet.ru/rus/ia869 (Дата обращения: 08.12.2026)
 
 **Краткое описание:** Предложена процедура аппроксимации множества Парето для задач с дифференцируемыми критериями и определёнными математическими предпосылками.
 
@@ -77,7 +77,7 @@ URL: https://www.mathnet.ru/rus/ia869
 
 **5. Юртаев А. Г. Обоснование целесообразности применения эвристических алгоритмов при решении задач многокритериальной оптимизации методом поиска Парето-фронта // Вестник компьютерных и информационных технологий. 2026. № 1. С. 3–11.**
 
-URL: https://vkit.ru/index.php/current-issue-rus/1491-003-011 
+URL: https://vkit.ru/index.php/current-issue-rus/1491-003-011 (Дата обращения: 08.12.2026)
 
 **Краткое описание:** Рассмотрена дискретная трёхкритериальная оптимизация, аппроксимация Парето-фронта и сравнение по гиперобъёму.
 
@@ -86,7 +86,7 @@ URL: https://vkit.ru/index.php/current-issue-rus/1491-003-011
 
 **6. Yang Z., Zeng W., Jin S., Qian C., Luo P., Liu W. AutoMMLab: Automatically Generating Deployable Models from Language Instructions for Computer Vision Tasks // Proceedings of the AAAI Conference on Artificial Intelligence. 2025. Vol. 39, № 21. P. 22056–22064.**
    
-URL: https://arxiv.org/abs/2402.15351
+URL: https://arxiv.org/abs/2402.15351 (Дата обращения: 08.12.2026)
 
 **Краткое описание:** Предложены система автоматического построения CV-моделей по текстовым требованиям и бенчмарк LAMP для оценки этапов процесса. 
 
@@ -95,7 +95,7 @@ URL: https://arxiv.org/abs/2402.15351
 
 **7. Padigela H., Shah C., Juyal D. ML-Dev-Bench: Comparative Analysis of AI Agents on ML Development Workflows. arXiv:2502.00964. 2025** 
 
-URL: https://arxiv.org/abs/2502.00964
+URL: https://arxiv.org/abs/2502.00964 (Дата обращения: 08.12.2026)
 
 **Краткое описание:** Бенчмарк из 30 заданий для ML-агентов; основной показатель — доля успешно выполненных заданий. 
 
@@ -103,27 +103,27 @@ URL: https://arxiv.org/abs/2502.00964
 
 **8. Qiang R. et al. MLE-Dojo: Interactive Environments for Empowering LLM Agents in Machine Learning Engineering // Advances in Neural Information Processing Systems. 2025. Vol. 38. Datasets and Benchmarks Track.**
 
-URL: https://proceedings.neurips.cc/paper_files/paper/2025/hash/0603c69125ad4b964bc9c4832f7b9f8f-Abstract-Datasets_and_Benchmarks_Track.html 
+URL: https://proceedings.neurips.cc/paper_files/paper/2025/hash/0603c69125ad4b964bc9c4832f7b9f8f-Abstract-Datasets_and_Benchmarks_Track.html (Дата обращения: 08.12.2026)
 
 **Краткое описание** Создана интерактивная среда ML-разработки; для сравнения агентов используются AUP, HumanRank и Elo. 
 
-**Чем полезен для работы** Сопоставление моделей на разных задачах и организация воспроизводимых запусков. |
+**Чем полезен для работы** Сопоставление моделей на разных задачах и организация воспроизводимых запусков. 
 
 **9. Garikaparthi A., Patwardhan M., Cohan A. ResearchGym: Evaluating Language Model Agents on Real-World AI Research // ICLR 2026 Workshop on Agents in the Wild. arXiv:2602.15112.**
 
-URL: https://arxiv.org/abs/2602.15112 
+URL: https://arxiv.org/abs/2602.15112 (Дата обращения: 08.12.2026)
 
 **Краткое описание** Предложены изолированные исследовательские задачи с проверкой результатов по исходным метрикам научных работ и регистрацией токеновых затрат. 
 
-**Чем полезен для работы** Архитектура экспериментальной среды, контроль ресурсов и нормализация качества относительно эталона. |
+**Чем полезен для работы** Архитектура экспериментальной среды, контроль ресурсов и нормализация качества относительно эталона. 
 
 **10. Zitzler E., Brockhoff D., Thiele L. The Hypervolume Indicator Revisited: On the Design of Pareto-compliant Indicators Via Weighted Integration // Evolutionary Multi-Criterion Optimization. LNCS. 2007. Vol. 4403. P. 862–876.**
 
-URL: https://www.research-collection.ethz.ch/entities/publication/9dcfa4da-76e4-40a4-8ded-f0dc541ed335
+URL: https://www.research-collection.ethz.ch/entities/publication/9dcfa4da-76e4-40a4-8ded-f0dc541ed335 (Дата обращения: 08.12.2026)
  
 **Краткое описание:** Рассматриваются теоретические свойства гиперобъёмного индикатора и особенности оценки аппроксимаций Парето-множества.
  
-**Чем полезен для работы:** Математическое обоснование Hypervolume и ограничений, связанных с его использованием. |
+**Чем полезен для работы:** Математическое обоснование Hypervolume и ограничений, связанных с его использованием. 
 
 
 ### Выводы по обзору
