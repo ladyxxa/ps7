@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="840" viewBox="0 0 2560 840" role="img" aria-label="TO-BE: воспроизводимое оценивание CV-MAS">
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 4 L0 8 Z" fill="#46627d"/></marker></defs>
+<rect width="2560" height="840" fill="#ffffff"/>
+<text x="34" y="46" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" fill="#132944">TO-BE: воспроизводимое оценивание CV-MAS</text>
+<rect x="34" y="65" width="2492" height="136" rx="7" fill="#f1f6fc" stroke="#d7e3ef"/>
+<rect x="34" y="65" width="112" height="136" rx="7" fill="#e1ebf7" stroke="#b8ccdf"/>
+<text x="48" y="133" font-size="15" font-weight="600" font-family="DejaVu Sans,Arial" fill="#28496c">Администратор</text>
+<rect x="34" y="201" width="2492" height="126" rx="7" fill="#f7faff" stroke="#d7e3ef"/>
+<rect x="34" y="201" width="112" height="126" rx="7" fill="#e1ebf7" stroke="#b8ccdf"/>
+<text x="48" y="264" font-size="15" font-weight="600" font-family="DejaVu Sans,Arial" fill="#28496c">Исследователь</text>
+<rect x="34" y="327" width="2492" height="290" rx="7" fill="#f1f6fc" stroke="#d7e3ef"/>
+<rect x="34" y="327" width="112" height="290" rx="7" fill="#e1ebf7" stroke="#b8ccdf"/>
+<text x="48" y="472" font-size="15" font-weight="600" font-family="DejaVu Sans,Arial" fill="#28496c">Бенчмарк</text>
+<rect x="34" y="617" width="2492" height="150" rx="7" fill="#f7faff" stroke="#d7e3ef"/>
+<rect x="34" y="617" width="112" height="150" rx="7" fill="#e1ebf7" stroke="#b8ccdf"/>
+<text x="48" y="692" font-size="15" font-weight="600" font-family="DejaVu Sans,Arial" fill="#28496c">Оценщик</text>
+<rect x="176" y="93" width="260" height="76" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="306" y="126.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Утвердить версию задания,</text>
+<text x="306" y="145.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">разбиения и метрику</text>
+<circle cx="165" cy="131" r="22" fill="#e7faef" stroke="#318b5e" stroke-width="2"/>
+<rect x="462" y="224" width="255" height="76" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="589.5" y="257.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Выбрать CV-MAS,</text>
+<text x="589.5" y="276.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">бюджет и seed</text>
+<polygon points="772,378 804,410 772,442 740,410" fill="#fff5da" stroke="#ab7e20" stroke-width="2"/>
+<text x="772" y="414" text-anchor="middle" font-size="13" font-family="DejaVu Sans,Arial" fill="#6b4c08">OK?</text>
+<rect x="855" y="367" width="240" height="86" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="975" y="405.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Создать RUN,</text>
+<text x="975" y="424.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">поставить в очередь</text>
+<rect x="1140" y="367" width="250" height="86" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="1265" y="405.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Запустить CV-MAS</text>
+<text x="1265" y="424.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">на GPU-worker</text>
+<rect x="1430" y="367" width="250" height="86" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="1555" y="405.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Контроль GPU/LLM</text>
+<text x="1555" y="424.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">во время запуска</text>
+<polygon points="1740,378 1772,410 1740,442 1708,410" fill="#fff5da" stroke="#ab7e20" stroke-width="2"/>
+<text x="1740" y="414" text-anchor="middle" font-size="13" font-family="DejaVu Sans,Arial" fill="#6b4c08">OK?</text>
+<rect x="1860" y="657" width="240" height="76" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="1980" y="690.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Независимо проверить</text>
+<text x="1980" y="709.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">модель на test</text>
+<rect x="2095" y="367" width="250" height="86" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="2220" y="405.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Сохранить результат,</text>
+<text x="2220" y="424.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">построить Pareto/HV</text>
+<circle cx="2420" cy="410" r="22" fill="#e6ecf3" stroke="#334f69" stroke-width="4"/>
+<rect x="880" y="516" width="245" height="69" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="1002.5" y="546" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Отказ + аудит</text>
+<text x="1002.5" y="565" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">(без создания RUN)</text>
+<circle cx="1180" cy="552" r="22" fill="#e6ecf3" stroke="#334f69" stroke-width="4"/>
+<rect x="1830" y="508" width="260" height="76" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="1960" y="541.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Зафиксировать статус,</text>
+<text x="1960" y="560.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">затраты и причину</text>
+<rect x="2140" y="514" width="205" height="64" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="2242.5" y="551" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Отчёт об ошибке</text>
+<circle cx="2420" cy="548" r="22" fill="#e6ecf3" stroke="#334f69" stroke-width="4"/>
+<polyline points="189,131 176,131" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="436,131 440,131 440,260 462,260" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="717,262 772,262 772,378" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="804,410 855,410" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="823" y="398" text-anchor="middle" font-size="12" font-family="DejaVu Sans,Arial" fill="#435e76">да</text>
+<polyline points="1095,410 1140,410" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="1390,410 1430,410" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="1680,410 1708,410" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="1772,410 1900,410 1900,642" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="1831" y="395" text-anchor="middle" font-size="12" font-family="DejaVu Sans,Arial" fill="#435e76">успех</text>
+<polyline points="2100,695 2180,695 2180,453" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="2345,410 2396,410" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="772,442 772,550 880,550" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="807" y="536" text-anchor="middle" font-size="12" font-family="DejaVu Sans,Arial" fill="#435e76">нет</text>
+<polyline points="1125,550 1156,550" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="1740,442 1740,546 1830,546" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<text x="1744" y="503" text-anchor="middle" font-size="12" font-family="DejaVu Sans,Arial" fill="#435e76">ошибка / лимит</text>
+<polyline points="2090,546 2140,546" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="2345,546 2396,548" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+</svg>
