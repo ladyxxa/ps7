@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="260" viewBox="0 0 1840 260" role="img" aria-label="AS-IS: ручная оценка CV-MAS">
+<defs><marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 4 L0 8 Z" fill="#46627d"/></marker></defs>
+<rect width="1840" height="260" fill="#ffffff"/>
+<text x="34" y="46" font-family="DejaVu Sans,Arial,sans-serif" font-size="24" font-weight="700" fill="#132944">AS-IS: ручная оценка CV-MAS</text>
+<rect x="34" y="64" width="1772" height="165" rx="7" fill="#f1f6fc" stroke="#d7e3ef"/>
+<rect x="34" y="64" width="112" height="165" rx="7" fill="#e1ebf7" stroke="#b8ccdf"/>
+<text x="48" y="146.5" font-size="15" font-weight="600" font-family="DejaVu Sans,Arial" fill="#28496c">Исследователь</text>
+<circle cx="176" cy="151" r="22" fill="#e7faef" stroke="#318b5e" stroke-width="2"/>
+<rect x="195" y="112" width="230" height="78" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="310" y="146.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Подобрать датасет</text>
+<text x="310" y="165.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">и разбиения</text>
+<rect x="480" y="112" width="250" height="78" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="605" y="146.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Настроить окружение</text>
+<text x="605" y="165.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">и запустить CV-MAS</text>
+<rect x="790" y="112" width="250" height="78" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="915" y="146.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Попытаться собрать</text>
+<text x="915" y="165.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">GPU-часы и токены</text>
+<rect x="1100" y="112" width="250" height="78" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="1225" y="146.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Оценить качество</text>
+<text x="1225" y="165.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">своими скриптами</text>
+<rect x="1410" y="112" width="235" height="78" rx="12" fill="#fff" stroke="#426c95" stroke-width="2"/>
+<text x="1527.5" y="146.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">Свести результаты</text>
+<text x="1527.5" y="165.5" text-anchor="middle" font-family="DejaVu Sans,Arial" font-size="14" fill="#1e3b57">вручную</text>
+<circle cx="1690" cy="151" r="22" fill="#e6ecf3" stroke="#334f69" stroke-width="4"/>
+<polyline points="198,151 195,151" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="425,151 480,151" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="730,151 790,151" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="1040,151 1100,151" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="1350,151 1410,151" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+<polyline points="1645,151 1668,151" fill="none" stroke="#46627d" stroke-width="2"  marker-end="url(#arrow)"/>
+</svg>
